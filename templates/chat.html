@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Support Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="chat">
+    <header class="chat-header">
+      <div>
+        <h1>Customer Support</h1>
+        <p>Ask about our products, services and policies</p>
+      </div>
+      <button id="clear-btn" type="button">Clear chat</button>
+    </header>
+
+    <div id="messages" class="messages" aria-live="polite"></div>
+
+    <form id="chat-form" class="chat-form" autocomplete="off">
+      <input id="question" type="text" maxlength="1000" placeholder="Type your question..." aria-label="Your question">
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>

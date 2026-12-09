@@ -1,0 +1,10 @@
+# Versions verified to install together on Python 3.13 (also fine on 3.12)
+langchain-community==0.4.2
+langchain-ollama==1.2.0
+langchain-text-splitters==1.2.0
+chromadb==1.5.9
+pypdf==7.3.0
+fastapi==0.165.2
+uvicorn==0.55.0
+jinja2==3.1.6
+python-dotenv==1.2.4

@@ -94,7 +94,7 @@ python main.py status
 
 ## Usage
 
-1. Put your documents in the `data/` folder. (The sample files there are placeholders; replace them with your own.)
+1. Put your documents in the `data/` folder. The repository includes a small sample dataset there (see [Sample data](#sample-data)); delete it and add your own files to use the chatbot for your company.
 2. Index them:
 
    ```bash
@@ -126,6 +126,30 @@ python main.py status
 | Edit or replace a file | Save over it, run `ingest` |
 | Delete files | Delete from `data/`, run `rebuild` (`ingest` does not remove chunks of deleted files) |
 | Change chunk size or embedding model | Edit `.env`, run `rebuild` |
+
+## Sample data
+
+`data/` contains a small demo dataset about Microsoft's public consumer information (company overview, accounts,
+privacy, services agreement, Microsoft 365, Azure, Copilot and more). The same 28 short reference texts are provided
+in all three supported formats (`.txt`, `.csv`, `.pdf`) to show that each format loads correctly.
+
+The texts are concise paraphrases written from Microsoft's public web pages. They are **not official Microsoft
+content**, are not legal advice, and may be out of date; each entry lists the official source URL it was based on.
+This project is not affiliated with or endorsed by Microsoft.
+
+Because the same content exists in three files, an answer may list the same fact from three sources. With your own
+documents you normally keep a single copy of each.
+
+Example questions to try:
+
+| Question | Expected answer |
+|---|---|
+| Where is Microsoft headquartered? | Redmond, Washington (moved there in 1986) |
+| When was Microsoft founded? | 1975 |
+| How long does the account recovery form take? | The result is emailed, generally within 24 hours |
+| Can support agents send me a password reset link? | No |
+| What is Azure? / What services does it include? | A cloud platform; compute, storage, networking, databases, AI and more |
+| How much does Microsoft 365 Family cost? | Not in the documents, so the bot says the information is not available |
 
 ## Configuration
 
@@ -163,8 +187,9 @@ If the bot says "not found" although the answer is in your documents, lower `RET
 
 ## Data and privacy
 
-Only add documents you are allowed to use and share. If you publish this repository, do not include
-confidential or copyrighted documents in `data/`.
+Everything runs locally, and nothing you ask or index is sent to a cloud service. Only add documents you are
+allowed to use. If you publish your own copy of this repository, do not include confidential or copyrighted
+documents in `data/`.
 
 ## License
 
